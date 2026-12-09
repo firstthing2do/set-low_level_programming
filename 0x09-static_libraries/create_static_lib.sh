@@ -1,5 +1,9 @@
 
 #!/bin/bash
-gcc -Wall -Werror -Wextra -pedantic -std=gnu89 -c *.c
+set -e
+
+rm -f ./*.o
+gcc -c *.c
 ar rcs liball.a *.o
+rm -f ./*.o
 
